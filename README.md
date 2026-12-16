@@ -61,5 +61,5 @@ try {
 export IOT_APP_ID=app_xxx
 export IOT_SECRET_KEY=sk_xxx
 export IOT_ENDPOINT=https://iot.migui.vip/api/v1
-npm run example
+node sample.mjs
 ```
