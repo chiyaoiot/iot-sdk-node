@@ -1,0 +1,54 @@
+{
+  "name": "@chiyaoiot/iot-sdk-node",
+  "version": "1.0.0",
+  "description": "Chiyao IoT northbound OpenAPI Node.js SDK (appID + secretKey)",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsup src/index.ts --format esm,cjs --dts --clean",
+    "test": "vitest run",
+    "example": "tsx examples/basic.ts"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "iot",
+    "chiyao",
+    "openapi",
+    "sdk"
+  ],
+  "license": "MIT",
+  "homepage": "https://github.com/chiyaoiot/iot-sdk-node",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chiyaoiot/iot-sdk-node.git"
+  },
+  "bugs": {
+    "url": "https://github.com/chiyaoiot/iot-sdk-node/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsup": "^8.3.5",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  }
+}
