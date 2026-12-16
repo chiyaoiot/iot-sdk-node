@@ -3,7 +3,7 @@
  *
  *   export IOT_APP_ID=app_xxx
  *   export IOT_SECRET_KEY=sk_xxx
- *   export IOT_ENDPOINT=http://localhost/api/v1
+ *   export IOT_ENDPOINT=https://iot.migui.vip/api/v1
  *   npm run example
  *   npx tsx examples/basic.ts --create-task=device_key
  */
@@ -12,7 +12,7 @@ import { GatewayClient, GatewayException } from "../src/index.js";
 
 const appId = process.env.IOT_APP_ID ?? "";
 const secretKey = process.env.IOT_SECRET_KEY ?? "";
-const endpoint = process.env.IOT_ENDPOINT ?? "http://localhost/api/v1";
+const endpoint = process.env.IOT_ENDPOINT ?? "https://iot.migui.vip/api/v1";
 
 if (!appId || !secretKey) {
   console.error("请设置环境变量 IOT_APP_ID、IOT_SECRET_KEY（可选 IOT_ENDPOINT）");
